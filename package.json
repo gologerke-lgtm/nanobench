@@ -1,0 +1,13 @@
+{
+  "name": "nanobench",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js statistical micro-benchmark runner and heap memory profiler",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "demo": "node demo.js"
+  },
+  "keywords": ["benchmark", "profiler", "performance", "memory", "zero-dependency"],
+  "author": "gologerke-lgtm",
+  "license": "MIT"
+}
